@@ -679,3 +679,6 @@ a.pc-doc .pc-doc__status { background: var(--pc-indigo-deep); color: #fff; }
 .pc-product__media { padding: 0; }
 .pc-product__img { display: block; width: 100%; height: auto; background: #ffffff; transition: transform 0.45s var(--pc-bounce); }
 .pc-product:hover .pc-product__img { transform: scale(1.03); }
+
+/* Кнопка «Характеристики» */
+.pc-product .specs-open { margin-top: var(--pc-s2); }
