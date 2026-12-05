@@ -670,3 +670,12 @@ a.pc-doc .pc-doc__status { background: var(--pc-indigo-deep); color: #fff; }
   .pc-header, .pc-callbar, .pc-cookie, .pc-ticker__toggle { display: none !important; }
   .pc-js .pc-reveal { opacity: 1; transform: none; }
 }
+
+/* BOSSCOL: логотип и фото продукции */
+.pc-brand__mark { width: 30px; height: 30px; }
+.pc-brand__word { width: 116px; height: 17px; }
+.pc-hero__photo { width: min(70%, 320px); height: auto; background: #ffffff; border-radius: 10px; transform: rotate(2deg); box-shadow: 0 24px 40px -18px rgb(25 27 56 / 0.4); }
+.pc-js .pc-hero__photo { animation: pc-drop 1s 0.15s var(--pc-bounce) both; }
+.pc-product__media { padding: 0; }
+.pc-product__img { display: block; width: 100%; height: auto; background: #ffffff; transition: transform 0.45s var(--pc-bounce); }
+.pc-product:hover .pc-product__img { transform: scale(1.03); }
